@@ -124,8 +124,9 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/ClawBio/ClawBio
-    - icon: fontawesome/brands/discord
-      link: https://discord.gg/clawbio
+    - icon: fontawesome/brands/slack
+      link: https://clawbio.ai/join/slack/
+      name: Join Slack
   generator: false
 
 copyright: "&copy; 2026 ClawBio — Research and educational tool. Not a medical device."
