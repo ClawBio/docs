@@ -35,12 +35,13 @@ theme:
 
 nav:
   - Home: index.md
-  - Berlin 2026:
-    - The Event: hackathon/berlin/index.md
-    - Setup: hackathon/berlin/setup.md
-    - Nebius Quickstart: hackathon/berlin/nebius-quickstart.md
-    - Challenges: hackathon/berlin/tracks.md
-    - Challenge Data: hackathon/berlin/data/index.md
+  - Hackathons:
+    - Berlin 2026:
+      - The Event: hackathon/berlin/index.md
+      - Setup: hackathon/berlin/setup.md
+      - Nebius Quickstart: hackathon/berlin/nebius-quickstart.md
+      - Challenges: hackathon/berlin/tracks.md
+      - Challenge Data: hackathon/berlin/data/index.md
   - Skills:
     - Skill Library: skills/index.md
     - PharmGx Reporter: skills/pharmgx-reporter.md
