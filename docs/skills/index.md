@@ -7,7 +7,7 @@ description: Browse all ClawBio bioinformatics skills
 
 ClawBio ships with **24+ skills** spanning pharmacogenomics, population genetics, single-cell biology, variant annotation, and more. Every skill includes demo data for instant testing.
 
-## Production-Ready Skills
+## Featured Skills
 
 <div class="section-cards">
 
@@ -77,10 +77,10 @@ ClawBio ships with **24+ skills** spanning pharmacogenomics, population genetics
 
 | Skill | Domain | Status |
 |-------|--------|--------|
-| Bio Orchestrator | Routing | Production |
-| ClinPGx | Pharmacogenomics | Production |
-| Profile Report | Multi-skill | Production |
-| UKB Navigator | UK Biobank | Production |
+| Bio Orchestrator | Routing | Implemented |
+| ClinPGx | Pharmacogenomics | Implemented |
+| Profile Report | Multi-skill | Implemented |
+| UKB Navigator | UK Biobank | Implemented |
 | Ancestry PCA | Population genetics | SKILL.md only |
 | Metagenomics | Microbiome | SKILL.md only |
 | Semantic Similarity | Research gaps | SKILL.md only |
@@ -90,7 +90,7 @@ ClawBio ships with **24+ skills** spanning pharmacogenomics, population genetics
 | Repro Enforcer | Reproducibility | SKILL.md only |
 | Seq Wrangler | Sequence QC | SKILL.md only |
 | Labstep | Lab notebook | SKILL.md only |
-| scRNA Embedding | Single-cell | Production |
+| scRNA Embedding | Single-cell | Implemented |
 
 ## Run Any Demo
 
