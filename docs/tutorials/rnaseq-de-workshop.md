@@ -94,7 +94,7 @@ The hand-off is concrete: `diff-visualizer` accepts the directory containing `ta
 
 ## Team scoping worksheet
 
-Complete individually, then exchange with a partner. Browse the [skill library](../skills/index.md) and inspect existing code and tests before proposing new work. Your contribution might be an adapter, regression test, documentation improvement or reproducible bug report.
+Complete individually, then exchange with a partner. Browse the [skill library](https://clawbio.ai/skills) and inspect existing code and tests before proposing new work. Your contribution might be an adapter, regression test, documentation improvement or reproducible bug report.
 
 | Prompt | Your answer |
 | --- | --- |

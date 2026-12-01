@@ -179,4 +179,4 @@ Once ClawBio is installed, any agent can run every skill through the `clawbio` c
 
 - [Run Your First Skill](run-your-first-skill.md): the ClawBio tutorial series starts here.
 - [Variant Interpretation Workshop](variant-interpretation-workshop.md): a real human genome in Google Colab, no install at all.
-- [Skill Library](../skills/index.md): every skill with its demo command.
+- [Skill Library](https://clawbio.ai/skills): every skill with its demo command.

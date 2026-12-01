@@ -93,4 +93,4 @@ Then open a pull request at [github.com/ClawBio/ClawBio](https://github.com/Claw
 - Start with SKILL.md — the domain decisions are harder and more valuable than the code
 - Reference authoritative guidelines (CPIC, ACMG, EDAM) with DOIs where possible
 - Keep demo data small and deterministic
-- Look at [PharmGx Reporter](../skills/pharmgx-reporter.md) as a reference implementation
+- Look at [PharmGx Reporter](https://github.com/ClawBio/ClawBio/tree/main/skills/pharmgx-reporter) as a reference implementation
