@@ -33,13 +33,6 @@ the script, demo data and tests. If your framework reads Agent Skills (`~/.agent
 convention Cursor, VS Code, Codex and Zed share), copy the folders there and there is
 nothing to integrate.
 
-## MCP Bridge (deprecated)
-
-ClawBio 0.6.0 added an MCP server (`clawbio mcp`) exposing skills as tools. It is
-deprecated as of 0.7.0 and will be removed in 0.8.0; see the
-[MCP page](../reference/mcp.md) for why and how to migrate. Do not build a new
-integration on it.
-
 ## Direct Integration
 
 Integrate directly with the CLI:
