@@ -18,14 +18,9 @@ A complete skill consists of:
 
 You do not need all of these to start. A SKILL.md-only contribution is valuable on its own.
 
-## Step 1 — Scaffold
+## Step 1 — Copy the skill template
 
-```bash
-cd ClawBio
-clawbio init my-skill-name
-```
-
-This creates `skills/my-skill-name/` with template files.
+Follow the [repository contribution guide](https://github.com/ClawBio/ClawBio/blob/main/CONTRIBUTING.md#1-copy-the-template) to set up your checkout and copy the template into your new skill directory.
 
 ## Step 2 — Write SKILL.md
 
@@ -70,23 +65,9 @@ if __name__ == "__main__":
     main()
 ```
 
-## Step 5 — Validate and Submit
+## Step 5 — Test and submit
 
-```bash
-# Validate your skill structure
-clawbio validate skills/my-skill-name/
-
-# Run demo mode
-python3 skills/my-skill-name/my_skill_name.py --demo --output /tmp/demo
-
-# Create a branch and submit
-git checkout -b skill/my-skill-name
-git add skills/my-skill-name/
-git commit -m "Add my-skill-name skill"
-git push origin skill/my-skill-name
-```
-
-Then open a pull request at [github.com/ClawBio/ClawBio](https://github.com/ClawBio/ClawBio).
+Follow the [repository contribution guide](https://github.com/ClawBio/ClawBio/blob/main/CONTRIBUTING.md#4-test-locally) to run the demo and tests for your skill. Then follow its submission instructions.
 
 ## Tips
 
