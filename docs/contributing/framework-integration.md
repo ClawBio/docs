@@ -92,5 +92,4 @@ ls /tmp/test/
 
 ## Questions?
 
-- Open a [GitHub Discussion](https://github.com/ClawBio/ClawBio/discussions)
 - Join our [Discord](https://discord.gg/clawbio)
