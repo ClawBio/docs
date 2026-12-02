@@ -163,6 +163,14 @@ uv sync
 uv run python clawbio.py run pharmgx --demo
 ```
 
+## Using the CLI
+
+- List skills with `clawbio list`.
+- Run the PharmGx demo with `clawbio run pharmgx --demo`.
+- Check the options supported by your installation with `clawbio --help` or `clawbio run --help`.
+
+Browse the [Skill Library](skills/index.md) for individual skill guides. From a source checkout, use `uv run python clawbio.py` in place of `clawbio`.
+
 <h2 class="section-heading">Explore</h2>
 
 
