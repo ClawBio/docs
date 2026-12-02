@@ -6,15 +6,12 @@ description: Technical documentation, tutorials, and skill reference for ClawBio
 <div class="hero">
   <h1 class="hero__title">ClawBio Documentation</h1>
   <p class="hero__subtitle">Run real genomics with an AI agent in about ten minutes. No coding experience needed.</p>
-  <p>
+  <div class="hero__actions">
     <a href="#start-here" class="md-button md-button--primary">Start here</a>
-    &nbsp;
     <a href="tutorials/conversational-genome/" class="md-button">Try Conversational Genome</a>
-    &nbsp;
     <a href="https://clawbio.ai" class="md-button">ClawBio Home</a>
-    &nbsp;
     <a href="https://github.com/ClawBio/ClawBio" class="md-button">GitHub</a>
-  </p>
+  </div>
 </div>
 
 ## Start here { #start-here }

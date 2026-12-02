@@ -470,6 +470,25 @@
   max-width: 560px;
 }
 
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.hero__actions .md-button {
+  padding-inline: 0.65rem;
+  max-width: 100%;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .hero__actions {
+    flex-direction: column;
+  }
+}
+
 [data-md-color-scheme="clawbio"] .hero {
   border-bottom-color: #21262d;
 }
