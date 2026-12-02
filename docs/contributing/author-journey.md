@@ -36,7 +36,7 @@ The SKILL.md is the most important file. It encodes the domain decisions a train
 - **Safety Rules**: what the skill must never do, when to defer to a human
 - **Agent Boundary**: what the skill does and does not cover
 
-See the [SKILL.md specification](../reference/skillmd-spec.md) for the full schema.
+See [Authoring a ClawBio Skill](../reference/skillmd-spec.md) for the upstream format and ClawBio template.
 
 ## Step 3 — Add Demo Data
 

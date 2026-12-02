@@ -261,4 +261,4 @@ uv run python clawbio.py run pharmgx --demo
 </div>
 
 
-[Skill Library](skills/index.md) · [SKILL.md Spec](reference/skillmd-spec.md) · [Contributing](contributing/index.md) · [All Tutorials](tutorials/index.md) · [Presentations](presentations/index.md)
+[Skill Library](skills/index.md) · [Authoring a ClawBio Skill](reference/skillmd-spec.md) · [Contributing](contributing/index.md) · [All Tutorials](tutorials/index.md) · [Presentations](presentations/index.md)
