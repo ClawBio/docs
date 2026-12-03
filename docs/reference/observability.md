@@ -15,8 +15,9 @@ the exporter package is not imported.
 
 ## What gets recorded
 
-Each run writes one `skill_run` span. Skills that call external tools add a
-child span per call, named `execute_tool <tool>`.
+Each run writes one `skill_run` span. The audit module can also record a child
+span per tool call (`tool_call()` in `clawbio/common/audit.py`, named
+`execute_tool <tool>`), but no skill calls it yet.
 
 By default spans are appended to `~/.clawbio/audit.jsonl`. Set
 `CLAWBIO_AUDIT_LOG` to put that file somewhere else. A record looks like this:
@@ -77,7 +78,7 @@ uvx --from arize-phoenix phoenix serve      # UI and OTLP/HTTP on :6006
 
 In a second terminal, run a skill as in [Turn on export](#turn-on-export). Then
 open <http://localhost:6006>. The run appears under the **clawbio** project as a
-`skill_run` span of kind `CHAIN`. Any tool calls show as `TOOL` spans beneath it.
+`skill_run` span of kind `CHAIN`.
 
 ## Name the project
 
@@ -145,6 +146,8 @@ For the complete list of what ClawBio sends, skill by skill, see
   warning above), and that the endpoint takes OTLP over HTTP, not gRPC. Phoenix
   takes OTLP/HTTP on `:6006` and gRPC on `:4317`. ClawBio speaks HTTP, so use
   `:6006`.
-- **A run pauses at the end.** ClawBio flushes spans before it exits and gives
-  up on an unreachable collector after 5 seconds. The analysis itself is not
-  affected.
+- **A run pauses at the end and prints `Failed to export spans batch`.** The
+  collector is down or unreachable. ClawBio flushes spans before it exits: it
+  retries a refused connection for about 3 seconds, and waits up to 5 seconds
+  for a collector that never answers. The run still exits normally, and the
+  span is still in the local audit log.
