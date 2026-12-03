@@ -10,7 +10,7 @@ ClawBio skills run locally, process sensitive genetic data, and are invoked by A
 ## Core Principles
 
 1. **Local execution**: genetic data never leaves the user's machine
-2. **No network access**: skills should not make outbound network calls during analysis
+2. **No network access**: skills should not make outbound network calls during analysis. The one opt-in exception is exporting audit spans, described in [Observability](observability.md)
 3. **Filesystem discipline**: skills should only read inputs and write to declared output paths
 4. **No shell injection**: no `eval`, `exec`, or `subprocess` with `shell=True`
 

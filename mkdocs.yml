@@ -87,6 +87,7 @@ nav:
     - CLI: reference/cli.md
     - MCP Server (deprecated): reference/mcp.md
     - Security: reference/security.md
+    - Observability: reference/observability.md
     - Contributing: contributing/index.md
   - Presentations: presentations/index.md
   - Hackathon:
