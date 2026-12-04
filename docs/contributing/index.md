@@ -17,7 +17,7 @@ ClawBio is an open project. Anyone can contribute a skill -- from a simple SKILL
     <span class="time-estimate">30 min</span>
   </div>
   <h3 class="tutorial-card__title">Author a Skill</h3>
-  <p class="tutorial-card__desc">Create a new bioinformatics skill from scratch using our scaffolding tools.</p>
+  <p class="tutorial-card__desc">Create a new bioinformatics skill from scratch using the ClawBio skill template.</p>
 </a>
 
 <a class="tutorial-card" href="framework-integration/">
@@ -33,28 +33,7 @@ ClawBio is an open project. Anyone can contribute a skill -- from a simple SKILL
 
 ## Quick Start
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/ClawBio/ClawBio.git
-cd ClawBio
-
-# 2. Scaffold a new skill
-clawbio init my-new-skill
-
-# 3. Edit the generated SKILL.md
-#    Fill in domain decisions, safety rules, inputs/outputs
-
-# 4. Add demo data and implementation (optional for MVP)
-
-# 5. Validate locally
-clawbio validate skills/my-new-skill/
-
-# 6. Submit a pull request
-git checkout -b skill/my-new-skill
-git add skills/my-new-skill/
-git commit -m "Add my-new-skill"
-git push origin skill/my-new-skill
-```
+Follow the [repository contribution guide](https://github.com/ClawBio/ClawBio/blob/main/CONTRIBUTING.md) to set up ClawBio, copy the skill template, and test your contribution.
 
 ## What Makes a Good Skill
 

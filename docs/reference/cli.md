@@ -7,19 +7,6 @@ description: Complete command-line reference for all ClawBio skills
 
 Every ClawBio skill with a Python implementation is invocable via the command line. All skills follow a consistent argument pattern: `--input`, `--output`, and `--demo`.
 
-## ClawBio CLI Tools
-
-```bash
-# Scaffold a new skill
-clawbio init <skill-name>
-
-# Validate a skill against the SKILL.md schema
-clawbio validate skills/<skill-name>/
-
-# Publish a skill to the registry
-clawbio publish skills/<skill-name>/
-```
-
 ## Skill Commands
 
 ### PharmGx Reporter

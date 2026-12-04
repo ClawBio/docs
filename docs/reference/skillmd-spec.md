@@ -138,8 +138,6 @@ The formal JSON schema for SKILL.md frontmatter validation is available at:
 https://clawbio.ai/schemas/skillmd-v2.0.json
 ```
 
-Use `clawbio validate` to check a SKILL.md against this schema locally.
-
 ## Versioning
 
 SKILL.md follows semantic versioning:
