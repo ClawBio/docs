@@ -79,5 +79,4 @@ ClawBio follows the [Contributor Covenant](https://www.contributor-covenant.org/
 
 ## Questions?
 
-- Open a [GitHub Discussion](https://github.com/ClawBio/ClawBio/discussions)
 - Join our [Discord](https://discord.gg/clawbio)
