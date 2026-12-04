@@ -216,7 +216,7 @@ uv run python clawbio.py run pharmgx --demo
   <p class="tutorial-card__desc">Write a SKILL.md, add Python implementation, and submit a PR.</p>
 </a>
 
-<a class="tutorial-card" href="skills/">
+<a class="tutorial-card" href="https://clawbio.ai/skills">
   <div class="tutorial-card__header">
     <span class="difficulty-badge difficulty-badge--tutorial">Reference</span>
   </div>
@@ -261,4 +261,4 @@ uv run python clawbio.py run pharmgx --demo
 </div>
 
 
-[Skill Library](skills/index.md) · [SKILL.md Spec](reference/skillmd-spec.md) · [Contributing](contributing/index.md) · [All Tutorials](tutorials/index.md) · [Presentations](presentations/index.md)
+[Skill Library](https://clawbio.ai/skills) · [SKILL.md Spec](reference/skillmd-spec.md) · [Contributing](contributing/index.md) · [All Tutorials](tutorials/index.md) · [Presentations](presentations/index.md)
